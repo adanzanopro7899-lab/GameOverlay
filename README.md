@@ -20,7 +20,7 @@ Android-приложение для захвата экрана с оверле�
 
 ## Стек
 
-- Kotlin
+- Kotli. 67
 - Android SDK 34
 - TensorFlow Lite 2.14
 - Shizuku API
